@@ -1,3 +1,7 @@
-FsDb
-simple filesystem storage for binary data
-support multithreading and batch processing of data
+# FsDb
+
+simple filesystem storage for binary data. 
+
+Support:
+* multithreading
+* batch processing of data
